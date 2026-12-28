@@ -64,7 +64,7 @@ within a virtual cybersecurity lab environment.
 
 ### 📊 Project Presentation
 
-[View PowerPoint Presentation](Project 1 - Zean Hussain.pptx)
+[View PowerPoint Presentation](Project%201%20-%20Zean%20Hussain.pptx)
 
 ### 🎥 Video Presentation
 
