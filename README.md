@@ -70,7 +70,7 @@ within a virtual cybersecurity lab environment.
 
 ### 🎥 Video Presentation
 
-🎬 [Watch Narrated Project Video](PASTE_VIDEO_LINK_HERE)
+🎬 [Watch Narrated Project Video]((https://youtu.be/kC3rraVS1Mk))
 
 ## Hands-On Training
 
