@@ -64,11 +64,13 @@ within a virtual cybersecurity lab environment.
 
 ### 📊 Project Presentation
 
-[View PowerPoint Presentation](Project%201%20-%20Zean%20Hussain.pptx)
+📄 [View Project Presentation (PDF)](Project%201%20-%20Zean%20Hussain.pdf)
+
+📊 [Download Original PowerPoint](Project%201%20-%20Zean%20Hussain.pptx)
 
 ### 🎥 Video Presentation
 
-[Watch Narrated Project Video](PASTE_VIDEO_LINK_HERE)
+🎬 [Watch Narrated Project Video](PASTE_VIDEO_LINK_HERE)
 
 ## Hands-On Training
 
